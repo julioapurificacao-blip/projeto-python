@@ -10,3 +10,8 @@ Roteiro prático de Git e Python
 - GitHub
 git add README.md
 git commit -m "Adiciona documentação do projeto"
+
+Participantes do Projeto
+Enzo Alberto Amparo Ferreira
+julio cesar dos anjos da purificacao
+Rebeca Santana
